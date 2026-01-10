@@ -8,23 +8,24 @@ const products = [
     {
         name: "HP 255 Athlon 4 GB/ 128 GB SSD",
         price: 46000,
-        image: "https://placehold.co/200x200/png?text=HP+Laptop",
+        image: "/images/laptop.png",
         link: "/product/laptop"
     },
     {
         name: "Apple iPhone 15 (128 GB) - Blue",
         price: 46000,
-        image: "https://placehold.co/200x200/png?text=iPhone+15"
+        image: "/images/phone.png"
     },
     {
         name: "Basics Wired Keyboard and Mouse",
         price: 46000,
-        image: "https://placehold.co/200x200/png?text=Keyboard"
+        image: "/images/keyboard.png"
+
     },
     {
         name: "Canon EOS R50 RF-S18-45mm f/4.5-6.3...",
         price: 46000,
-        image: "https://placehold.co/200x200/png?text=Camera"
+         image: "/images/camera.png"
     }
 ];
 

@@ -9,35 +9,36 @@ export default function TopBrandMobileList() {
             name: "HP 255 Athlon 4 GB/ 128 GB SSD",
             price: "₹ 46,000",
             rating: 4.5,
-            image: "https://placehold.co/400x300/png?text=HP+Laptop",
+            image: "/images/laptop.png",
         },
         {
             id: 2,
             name: "Apple iPhone 15 (128 GB) - Blue",
             price: "₹ 54,740",
             rating: 4.8,
-            image: "https://placehold.co/300x400/png?text=iPhone+15",
+            image: "/images/phone.png",
         },
         {
             id: 3,
             name: "Basics Wired Keyboard and Mouse",
             price: "₹ 560",
             rating: 4.2,
-            image: "https://placehold.co/400x200/png?text=Keyboard",
+            image: "/images/keyboard.png",
+
         },
         {
             id: 4,
             name: "Canon EOS R50 RF-S18-45mm f/4.5-6.3...",
             price: "₹ 27,000",
             rating: 4.7,
-            image: "https://placehold.co/300x300/png?text=Canon+EOS",
+            image: "/images/camera.png",
         },
         {
             id: 5,
             name: "Noise Twist Round dial Smart Watch....",
             price: "₹ 1,300",
             rating: 4.0,
-            image: "https://placehold.co/300x300/png?text=Smart+Watch",
+            image: "/images/watch.png",
         },
     ];
 

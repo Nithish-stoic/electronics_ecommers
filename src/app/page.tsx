@@ -7,11 +7,11 @@ import Testimonials from "@/components/Testimonials";
 
 // Mock Data
 const topDeals = [
-  { name: "Laptop 14 inch Intel Core", price: 44000, rating: 5, image: "https://placehold.co/200x150/png?text=Laptop" },
-  { name: "Apple iPhone 14 128GB", price: 54000, rating: 5, image: "https://placehold.co/100x200/png?text=iPhone" },
-  { name: "Wireless Mechanical Keyboard", price: 1500, rating: 4, image: "https://placehold.co/200x100/png?text=Keyboard" },
-  { name: "Canon EOS DSLR Camera", price: 35000, rating: 5, image: "https://placehold.co/150x150/png?text=Camera" },
-  { name: "Smart Watch Series 7", price: 1700, rating: 4, image: "https://placehold.co/100x100/png?text=Watch", isNew: true },
+  { name: "HP 255 Athlon 4 GB / 128 GB SSD", price: 46000, rating: 5, image: "/images/laptop.png" },
+  { name: "Apple iPhone 15 (128 GB) - Blue", price: 54740, rating: 5, image: "/images/phone.png" },
+  { name: "Basics Wired Keyboard and Mouse", price: 560, rating: 4, image: "/images/keyboard.png" },
+  { name: "Canon EOS R50 RF-S18-45mm f/4.5-6.3...", price: 27000, rating: 5, image: "/images/camera.png" },
+  { name: "Noise Twist Round dial Smart Watch...", price: 1300, rating: 4, image: "/images/watch.png" },
 ];
 
 const mobilePhones = [

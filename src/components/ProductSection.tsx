@@ -17,7 +17,7 @@ export default function ProductSection({ title, products }: ProductSectionProps)
         <section className="container mx-auto px-4 py-8">
             <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-bold text-gray-900">{title}</h2>
-                <a href="#" className="text-sm font-medium text-gray-500 hover:text-black">View all</a>
+                <a href="#" className="text-sm font-medium text-black hover:underline transition-all">View all</a>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">

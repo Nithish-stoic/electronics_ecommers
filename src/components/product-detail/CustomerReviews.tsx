@@ -72,7 +72,7 @@ export default function CustomerReviews() {
                                     <div className="w-8 h-8 rounded-full bg-gray-200 overflow-hidden relative">
                                         {/* Avatar placeholder */}
                                         <Image
-                                            src={`https://placehold.co/100x100/png?text=${review.name.charAt(0)}`}
+                                            src="/images/customer.png"
                                             alt={review.name}
                                             fill
                                             className="object-cover"

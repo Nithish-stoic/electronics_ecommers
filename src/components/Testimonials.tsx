@@ -6,37 +6,37 @@ const reviews = [
         name: "Rayan Delk",
         handle: "@Delk",
         comment: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book",
-        img: "https://placehold.co/100x100/png?text=RD"
+        img: "/images/person1.png"
     },
     {
         name: "Dinesh Kumar",
         handle: "@Dinesh",
         comment: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
-        img: "https://placehold.co/100x100/png?text=DK"
+        img: "/images/person2.png"
     },
     {
         name: "Sean Rose",
         handle: "@Rose",
         comment: "There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.",
-        img: "https://placehold.co/100x100/png?text=SR"
+        img: "/images/person3.png"
     },
     {
         name: "Kavin",
         handle: "@Kavin",
         comment: "The generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic words etc.",
-        img: "https://placehold.co/100x100/png?text=K"
+        img: "/images/person4.png"
     },
     {
         name: "Riya",
         handle: "@Riya",
         comment: "It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
-        img: "https://placehold.co/100x100/png?text=R"
+        img: "/images/person5.png"
     },
     {
         name: "Rayan Delk",
         handle: "@Delk",
         comment: "It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
-        img: "https://placehold.co/100x100/png?text=RD"
+        img: "/images/person6.png"
     }
 ];
 

@@ -3,12 +3,12 @@ import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 
 const categories = [
-    { name: "Smartphone", img: "https://placehold.co/100x150/png?text=Phone" },
-    { name: "Laptop", img: "https://placehold.co/150x100/png?text=Laptop" },
-    { name: "Headphone", img: "https://placehold.co/100x100/png?text=Headphone" },
-    { name: "Watch", img: "https://placehold.co/100x100/png?text=Watch" },
-    { name: "Keyboard", img: "https://placehold.co/150x50/png?text=Keyboard" },
-    { name: "Camera", img: "https://placehold.co/100x100/png?text=Camera" },
+    { name: "Smartphone", img: "/images/phone.png" },
+    { name: "Laptop", img: "/images/laptop.png" },
+    { name: "Headphone", img: "/images/headphone.png" },
+    { name: "Watch", img: "/images/watch.png" },
+    { name: "Keyboard", img: "/images/keyboard.png" },
+    { name: "Camera", img: "/images/camera.png" },
 ];
 
 export default function CategorySection() {
@@ -16,7 +16,7 @@ export default function CategorySection() {
         <section className="container mx-auto px-4 py-8">
             <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-bold text-gray-900">Explore Popular Categories</h2>
-                <a href="#" className="text-sm font-medium text-gray-500 hover:text-black">View all</a>
+                <a href="#" className="text-sm font-medium text-black hover:text-black">View all</a>
             </div>
 
             <div className="flex items-center gap-4">

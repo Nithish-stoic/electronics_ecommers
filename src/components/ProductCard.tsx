@@ -12,39 +12,45 @@ interface ProductProps {
 
 export default function ProductCard({ name, price, rating, image, isNew = false }: ProductProps) {
     return (
-        <div className="bg-white border border-gray-100 rounded-2xl p-4 hover:shadow-lg transition-shadow relative group">
+        <div className="bg-[#E0FFF8] rounded-xl p-3 hover:shadow-md transition-shadow relative group border border-transparent hover:border-cyan-100/50">
             {isNew && (
-                <span className="absolute top-4 left-4 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">
+                <span className="absolute top-2 left-2 z-10 bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded">
                     NEW
                 </span>
             )}
 
-            <div className="w-full h-40 relative mb-4 bg-gray-50 rounded-xl overflow-hidden flex items-center justify-center">
+            {/* White Image Container */}
+            <div className="w-full aspect-square relative mb-3 bg-white rounded-lg overflow-hidden flex items-center justify-center p-4">
                 <Image
                     src={image}
                     alt={name}
-                    width={150}
-                    height={150}
-                    className="object-contain group-hover:scale-105 transition-transform"
+                    width={180}
+                    height={180}
+                    className="object-contain group-hover:scale-110 transition-transform duration-300"
                 />
             </div>
 
-            <h3 className="font-semibold text-sm mb-1 line-clamp-2 min-h-[40px]">{name}</h3>
+            {/* Content */}
+            <h3 className="text-black text-sm font-medium mb-1 line-clamp-2 min-h-[40px] leading-tight">
+                {name}
+            </h3>
 
-            <div className="flex items-center gap-1 mb-2">
+            {/* Rating */}
+            <div className="flex items-center gap-0.5 mb-3">
                 {Array.from({ length: 5 }).map((_, i) => (
                     <Star
                         key={i}
-                        className={`w-3 h-3 ${i < rating ? 'fill-yellow-400 text-yellow-400' : 'fill-gray-200 text-gray-200'}`}
+                        className={`w-3.5 h-3.5 ${i < rating ? 'fill-[#FF5A2D] text-[#FF5A2D]' : 'fill-[#D1D5DB] text-[#D1D5DB]'}`}
                     />
                 ))}
             </div>
 
-            <div className="flex items-center justify-between">
-                <span className="font-bold text-lg">₹ {price.toLocaleString()}</span>
-                <button className="w-8 h-8 rounded-full bg-black text-white flex items-center justify-center hover:bg-gray-800 transition-colors">
-                    <ShoppingCart className="w-4 h-4" />
-                </button>
+            {/* Price */}
+            <div className="flex items-center">
+                <span className="text-black font-bold text-xl flex items-center gap-1">
+                    <span className="text-lg">₹</span>
+                    {price.toLocaleString()}
+                </span>
             </div>
         </div>
     );

@@ -15,7 +15,7 @@ export default function BestOffer() {
 
                     <div className="w-48 h-48 relative z-10 my-4 transform group-hover:scale-105 transition-transform duration-300">
                         <Image
-                            src="https://placehold.co/300x300/png?text=Washing+Machine"
+                            src="/images/washmachine.png"
                             alt="Washing Machine"
                             width={300}
                             height={300}
@@ -37,7 +37,7 @@ export default function BestOffer() {
 
                     <div className="w-40 h-56 relative z-10 my-2 transform group-hover:scale-105 transition-transform duration-300">
                         <Image
-                            src="https://placehold.co/200x350/png?text=Fridge"
+                            src="/images/fridge.png"
                             alt="Fridge"
                             width={200}
                             height={350}
@@ -59,7 +59,7 @@ export default function BestOffer() {
 
                     <div className="w-52 h-40 relative z-10 my-8 transform group-hover:scale-105 transition-transform duration-300 translate-y-4">
                         <Image
-                            src="https://placehold.co/300x200/png?text=Microwave"
+                            src="/images/microvan.png"
                             alt="Microwave"
                             width={300}
                             height={200}

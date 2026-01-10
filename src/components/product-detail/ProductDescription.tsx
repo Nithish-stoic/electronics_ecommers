@@ -10,7 +10,7 @@ export default function ProductDescription() {
                 {/* Row 1 */}
                 <div className="md:col-span-1 aspect-video relative rounded-xl overflow-hidden">
                     <Image
-                        src="https://placehold.co/600x400/png?text=Efficient+Everyday+Performance"
+                        src="/images/product-description.png"
                         alt="Efficient performance"
                         fill
                         className="object-cover"
@@ -18,7 +18,7 @@ export default function ProductDescription() {
                 </div>
                 <div className="md:col-span-1 aspect-video relative rounded-xl overflow-hidden">
                     <Image
-                        src="https://placehold.co/600x400/png?text=Work+Smart+Perform+Faster"
+                        src="/images/product-description-1.png"
                         alt="Work Smart"
                         fill
                         className="object-cover"
@@ -28,16 +28,33 @@ export default function ProductDescription() {
                 {/* Row 2 */}
                 <div className="md:col-span-1 aspect-video relative rounded-xl overflow-hidden">
                     <Image
-                        src="https://placehold.co/600x400/png?text=Everyday+Efficiency+AMD+Power"
+                        src="/images/product-description-2.png"
                         alt="AMD Power"
                         fill
                         className="object-cover"
                     />
                 </div>
-                <div className="md:col-span-1 grid grid-cols-2 gap-4">
+
+                <div className="md:col-span-1 aspect-video relative rounded-xl overflow-hidden">
+                    <Image
+                        src="/images/product-description-3.png"
+                        alt="AMD Power"
+                        fill
+                        className="object-cover"
+                    />
+                </div>
+                <div className="md:col-span-1 aspect-video relative rounded-xl overflow-hidden">
+                    <Image
+                        src="/images/product-description-4.png"
+                        alt="AMD Power"
+                        fill
+                        className="object-cover"
+                    />
+                </div>
+                {/* <div className="md:col-span-1 grid grid-cols-2 gap-4">
                     <div className="relative rounded-xl overflow-hidden aspect-square md:aspect-auto">
                         <Image
-                            src="https://placehold.co/300x400/png?text=Built+to+Connect"
+                            src="/images/product-description-3.png"
                             alt="Built to Connect"
                             fill
                             className="object-cover"
@@ -45,13 +62,13 @@ export default function ProductDescription() {
                     </div>
                     <div className="relative rounded-xl overflow-hidden aspect-square md:aspect-auto">
                         <Image
-                            src="https://placehold.co/300x400/png?text=Sized+for+Comfort"
+                            src="/images/product-description-3.png"
                             alt="Sized for Comfort"
                             fill
                             className="object-cover"
                         />
                     </div>
-                </div>
+                </div> */}
 
             </div>
 
@@ -59,7 +76,7 @@ export default function ProductDescription() {
            It looks like just 2 smaller images. 
            Let's just put them in a flex row container for the bottom part 
        */}
-            <div className="flex flex-wrap gap-4 pt-4">
+            {/* <div className="flex flex-wrap gap-4 pt-4">
                 <div className="relative rounded-xl overflow-hidden w-full md:w-64 h-64">
                     <Image
                         src="https://placehold.co/300x300/png?text=Multiple+Ports"
@@ -76,7 +93,7 @@ export default function ProductDescription() {
                         className="object-cover"
                     />
                 </div>
-            </div>
+            </div> */}
 
         </div>
     );

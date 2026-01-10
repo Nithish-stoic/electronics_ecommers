@@ -14,7 +14,7 @@ export default function ProductGallery() {
                     <Maximize2 className="w-4 h-4" />
                 </button>
                 <Image
-                    src="https://placehold.co/400x300/png?text=Lenovo+Laptop"
+                    src="/images/laptop.png"
                     alt="Lenovo Laptop"
                     width={400}
                     height={300}
@@ -24,17 +24,45 @@ export default function ProductGallery() {
 
             {/* Thumbnails */}
             <div className="flex gap-4">
-                {[1, 2, 3].map((i) => (
-                    <div key={i} className={`bg-gray-100 rounded-lg p-2 w-20 h-20 flex items-center justify-center cursor-pointer border-2 ${i === 1 ? 'border-orange-500' : 'border-transparent'}`}>
-                        <Image
-                            src={`https://placehold.co/100x100/png?text=View+${i}`}
-                            alt={`View ${i}`}
-                            width={60}
-                            height={60}
-                            className="object-contain"
-                        />
+                {/* Thumbnail 1: Front View */}
+                <div className="bg-gray-200 rounded-2xl p-2 w-32 h-32 flex items-center justify-center cursor-pointer border-2 border-transparent hover:border-orange-500 transition-all">
+                    <Image
+                        src="/images/lenovo.png"
+                        alt="Front View"
+                        width={100}
+                        height={100}
+                        className="object-contain"
+                    />
+                </div>
+
+                {/* Thumbnail 2: Back View */}
+                <div className="bg-gray-200 rounded-2xl p-2 w-32 h-32 flex items-center justify-center cursor-pointer border-2 border-transparent hover:border-orange-500 transition-all">
+                    <Image
+                        src="/images/laptop-back.png"
+                        alt="Back View"
+                        width={100}
+                        height={100}
+                        className="object-contain"
+                    />
+                </div>
+
+                {/* Thumbnail 3: Video Preview */}
+                <div className="bg-gray-200 rounded-2xl p-2 w-32 h-32 flex items-center justify-center cursor-pointer border-2 border-transparent hover:border-orange-500 transition-all relative">
+                    <Image
+                        src="/images/lenovo.png"
+                        alt="Video Preview"
+                        width={100}
+                        height={100}
+                        className="object-contain opacity-80"
+                    />
+                    <div className="absolute inset-0 flex items-center justify-center">
+                        <div className="bg-black/60 rounded-full p-2">
+                            <svg className="w-8 h-8 text-white fill-current" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
                     </div>
-                ))}
+                </div>
             </div>
         </div>
     );

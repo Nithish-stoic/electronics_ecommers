@@ -19,7 +19,7 @@ export default function ProductListingItem({ name, description, price, originalP
                 {/* Image */}
                 <div className="w-full md:w-64 h-48 bg-white rounded-lg flex items-center justify-center p-4 flex-shrink-0">
                     <Image
-                        src={image}
+                        src= "/images/lenovo.png"
                         alt={name}
                         width={200}
                         height={150}
