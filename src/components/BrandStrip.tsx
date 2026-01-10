@@ -5,7 +5,7 @@ const brands = [
     { name: "boAt", url: "/images/boAt_logo.png" },
     { name: "Skullcandy", url: "/images/skullcandy_logo.png" },
     { name: "AKG", url: "/images/AKG.png" },
-    { name: "Infinity", url: "/images/infinity.png" },
+    { name: "Infinity", url: "/images/Infinity.png" },
     { name: "harman/kardon", url: "/images/HK.png" },
     { name: "Mark Levinson", url: "/images/ML.png" },
     { name: "FLUX", url: "/images/flux-brand-logo.png" }
